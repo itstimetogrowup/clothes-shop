@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đăng nhập</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="auth-page">
+  <div class="auth-card">
+    <div class="auth-left">
+      <h2 class="auth-title">SIGN IN</h2>
+
+      <div class="auth-field">
+        <input id="username" class="auth-input" placeholder="Username" />
+      </div>
+
+      <div class="auth-field">
+        <input id="password" class="auth-input" type="password" placeholder="Password" />
+      </div>
+
+      <div class="auth-row">
+        <label class="auth-check">
+          <input type="checkbox" />
+          Remember me
+        </label>
+      </div>
+
+      <button id="btnLogin" type="button" class="auth-btn">Sign In</button>
+
+      <p id="msg" class="auth-msg"></p>
+
+      <a class="auth-link" href="/register.html">Don't have an account? Sign up</a>
+    </div>
+
+    <div class="auth-right">
+      <!-- Cách 1: dùng ảnh local (khuyên dùng): đặt ảnh vào client/images/auth.jpg -->
+      <img src="/images/auth.png" alt="Auth banner" />
+
+      <!-- Cách 2: nếu chưa có ảnh local, tạm dùng ảnh online (bỏ comment dòng dưới và comment dòng trên)
+      <img src="https://picsum.photos/seed/auth/1200/900" alt="Auth banner" />
+      -->
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

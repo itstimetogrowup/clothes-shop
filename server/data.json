@@ -1,0 +1,139 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Áo phông",
+      "price": 149000,
+      "image": "/images/aophong.png",
+      "description": "Áo phông cotton, form đẹp.",
+      "category": "Áo"
+    },
+    {
+      "id": 2,
+      "name": "Quần bò",
+      "price": 399000,
+      "image": "/images/quanbo.png",
+      "description": "Quần bò tốt.",
+      "category": "Quần"
+    },
+    {
+      "id": 3,
+      "name": "Hoodie",
+      "price": 459000,
+      "image": "/images/hoodie.png",
+      "description": "Áo ấm.",
+      "category": "Áo"
+    },
+    {
+      "id": 4,
+      "name": "Sơ mi",
+      "price": 299000,
+      "image": "/images/somi.png",
+      "description": "Áo đẹp",
+      "category": "Áo"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "478454",
+      "customer_name": "13",
+      "phone": "1234567890",
+      "address": "34",
+      "items": [
+        {
+          "product_id": 2,
+          "name": "Quần bò",
+          "price": 399000,
+          "qty": 1,
+          "size": "M",
+          "color": "black"
+        }
+      ],
+      "total": 399000,
+      "status": "shipping",
+      "created_at": "2026-01-16T21:13:05.667Z",
+      "created_by": "admin",
+      "updated_at": "2026-01-16T21:25:34.303Z"
+    },
+    {
+      "order_id": "836603",
+      "customer_name": "dfxgdfg",
+      "phone": "1234567890",
+      "address": "112321",
+      "items": [
+        {
+          "product_id": 1,
+          "name": "Áo phông",
+          "price": 149000,
+          "qty": 4,
+          "size": "M",
+          "color": "black"
+        }
+      ],
+      "total": 596000,
+      "status": "done",
+      "created_at": "2026-01-16T21:24:56.339Z",
+      "created_by": "admin",
+      "updated_at": "2026-01-16T21:25:21.167Z"
+    },
+    {
+      "order_id": "859712",
+      "customer_name": "sadfsd",
+      "phone": "0915127669",
+      "address": "34",
+      "items": [
+        {
+          "product_id": 1,
+          "name": "Áo phông",
+          "price": 149000,
+          "qty": 1,
+          "size": "M",
+          "color": "black"
+        },
+        {
+          "product_id": 2,
+          "name": "Quần bò",
+          "price": 399000,
+          "qty": 1,
+          "size": "M",
+          "color": "black"
+        }
+      ],
+      "total": 548000,
+      "status": "new",
+      "created_at": "2026-01-16T22:01:30.562Z",
+      "created_by": "admin"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "pass_hash": "$2b$10$.kP5jyHFoeDUAIW0P5gbTeO2MIC2DMwZ6EJWGtsNJjfKCMiMBbRpW",
+      "phone": "0123456789",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "1",
+      "password_hash": "$2b$10$jjTZy22G6ZRkswdTezo91u71KpAG23DRYftnNBGXZX5oeC97a7QHS",
+      "phone": "1234567890",
+      "role": "customer"
+    },
+    {
+      "id": 3,
+      "username": "capta1nmilo",
+      "password_hash": "$2b$10$7zcjoEwN6042kQNkm0qvGO24XDn4ZHBzPcSE8vRmBF/1lOW62dmDy",
+      "phone": "0937645124",
+      "role": "customer"
+    },
+    {
+      "id": 1768597692496,
+      "username": "khoi1",
+      "phone": "0915127669",
+      "role": "customer",
+      "pass_hash": "$2b$10$Yp5NhBhJorv5haQB619D.uP8GlshTQQznZhkht8caAKUMGNemFwRa",
+      "created_at": "2026-01-16T21:08:12.496Z"
+    }
+  ]
+}

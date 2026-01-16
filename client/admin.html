@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin - Sản phẩm</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="appHeader"></header>
+
+
+  <main class="container">
+    <div class="card">
+      <div class="p">
+        <b id="formTitle">Thêm sản phẩm</b>
+
+        <input id="pid" type="hidden" />
+
+        <div style="margin-top:10px">
+          <label>Tên</label><br/>
+          <input id="name" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px" />
+        </div>
+
+        <div style="margin-top:10px">
+          <label>Giá (VND)</label><br/>
+          <input id="price" type="number" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px" />
+        </div>
+
+        <div style="margin-top:10px">
+          <label>Link ảnh</label><br/>
+          <input id="image" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px" />
+        </div>
+
+        <div style="margin-top:10px">
+          <label>Mô tả</label><br/>
+          <input id="description" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px" />
+        </div>
+
+        <div style="margin-top:10px">
+          <label>Danh mục</label><br/>
+          <select id="category" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px;background:#fff">
+            <option value="Áo">Áo</option>
+            <option value="Quần">Quần</option>
+          </select>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:10px">
+          <button id="btnSave" style="padding:10px 14px;border:0;border-radius:10px;cursor:pointer">
+            Lưu
+          </button>
+          <button id="btnCancel" style="padding:10px 14px;border:1px solid #ddd;border-radius:10px;cursor:pointer;background:#fff">
+            Hủy sửa
+          </button>
+        </div>
+
+        <p id="msg"></p>
+      </div>
+    </div>
+
+    <div style="height:12px"></div>
+
+    <div class="card">
+      <div class="p">
+        <b>Danh sách sản phẩm</b>
+        <div id="list" style="margin-top:10px"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+  <script>
+  window.PAGE = { title: "Admin - Sản phẩm", hint: "Thêm / sửa / xóa sản phẩm", mode: "admin" };
+</script>
+<script src="header.js"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop Quần Áo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+ <header id="appHeader"></header>
+
+
+
+  <main class="container">
+    <div class="toolbar">
+      <input id="searchInput" placeholder="Tìm theo tên (ví dụ: áo)..." />
+      <select id="categorySelect">
+        <option value="">Tất cả</option>
+        <option value="Áo">Áo</option>
+        <option value="Quần">Quần</option>
+      </select>
+      <button id="btnSearch">Tìm</button>
+    </div>
+
+    <div id="status" class="status">Đang tải sản phẩm...</div>
+    <div id="grid" class="grid"></div>
+  </main>
+<script src="cart-lib.js"></script>
+<script src="app.js"></script>
+
+  <script src="app.js"></script>
+  <script>
+  window.PAGE = { title: "Shop quần áo của Khôi", hint: "Chúc bạn mua sắm vui vẻ", mode: "shop" };
+</script>
+
+<script src="cart-lib.js"></script>
+<script src="header.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>

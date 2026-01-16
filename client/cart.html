@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Giỏ hàng</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <h1>Giỏ hàng</h1>
+        <div class="hint"><a href="/" style="color:white">← Tiếp tục mua</a></div>
+      </div>
+      <div style="color:white">
+        (<span id="cartCount">0</span>) sản phẩm
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="list"></div>
+
+    <div class="card" style="margin-top:12px">
+      <div class="p" style="display:flex;justify-content:space-between;align-items:center">
+        <b>Tổng tiền:</b>
+        <b id="total">0đ</b>
+      </div>
+    </div>
+    <div style="margin-top:10px">
+  <a href="/checkout.html" style="display:inline-block;padding:10px 14px;border-radius:10px;background:#111;color:#fff;text-decoration:none">
+    Đi tới thanh toán
+  </a>
+</div>
+
+  </main>
+
+  <script src="cart-lib.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>
